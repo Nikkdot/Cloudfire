@@ -1,0 +1,22 @@
+html:not([data-cf-open="1"]) {
+  overflow: hidden !important;
+  background: #f7f8fa !important;
+}
+html:not([data-cf-open="1"])::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 2147483646 !important;
+  background: #f7f8fa !important;
+  pointer-events: auto !important;
+}
+html:not([data-cf-open="1"]) > *:not(#cloudfire-lock-shield-host):not(#cloudfire-hide-style) {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: none !important;
+  animation: none !important;
+  pointer-events: none !important;
+}

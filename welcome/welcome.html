@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudFire Setup</title>
+  <link rel="icon" type="image/png" href="../icons/icon48.png" />
+  <link rel="stylesheet" href="../styles/extension.css" />
+  <style>
+    .wrap { max-width: 440px; margin: 64px auto; padding: 0 20px; }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+    .brand img { width: 54px; height: 54px; border-radius: 12px; object-fit: contain; transform: scale(1.12); }
+    .row { margin-bottom: 16px; }
+    .err { color: var(--warn); font-size: 12px; font-weight: 500; min-height: 18px; margin-bottom: 10px; }
+    .note {
+      border-top: 1px solid var(--border);
+      padding-top: 14px; font-size: 11px; color: var(--muted); margin-top: 18px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <img src="../icons/icon128.png" alt="CloudFire" />
+      <div>
+        <h1 style="margin:0;font-size:19px;font-weight:600;letter-spacing:-0.015em;">Set up CloudFire</h1>
+        <div class="muted" style="margin-top:2px;">Create a panel password and a default PIN for locked sites.</div>
+      </div>
+    </div>
+
+    <form class="card" id="welcomeForm">
+      <div class="row">
+        <label for="panelPassword">Panel password</label>
+        <input id="panelPassword" class="input" type="password" placeholder="Required to open settings" required />
+      </div>
+      <div class="row">
+        <label for="globalPin">Global PIN</label>
+        <input id="globalPin" class="input mono" type="password" placeholder="Default PIN for protected sites" required />
+      </div>
+      <div class="err" id="errBox"></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;height:40px;">Save &amp; continue</button>
+      <div class="note">
+        To lock local files (<span class="mono">file:///</span>), enable <strong style="color:var(--text);">Allow access to file URLs</strong> in <span class="mono">chrome://extensions</span> &rarr; Details.
+      </div>
+    </form>
+
+    <div class="card hidden" id="doneCard" style="text-align:center;padding:30px 22px;">
+      <h2 style="margin:0 0 8px;font-size:17px;color:var(--success);">Setup complete</h2>
+      <p class="muted" style="font-size:12px;margin:0 0 16px;">
+        Click the CloudFire toolbar icon on any tab to protect a page, domain, or local file.
+      </p>
+      <button type="button" id="closeTabBtn" class="btn btn-secondary">Close tab</button>
+    </div>
+  </div>
+  <script type="module" src="welcome.js"></script>
+</body>
+</html>
