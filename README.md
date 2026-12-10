@@ -1,8 +1,8 @@
-# CloudFire
+# Cloudfire
 
 **Keep your websites private. One passcode at a time.**
 
-CloudFire is a browser extension that lets you protect websites, individual pages and local files with a passcode. Lock an entire domain or choose specific URLs without restricting access to the rest of the website.
+Cloudfire is a browser extension that lets you protect websites, individual pages and local files with a passcode. Lock an entire domain or choose specific URLs without restricting access to the rest of the website.
 
 <p align="left">
   <a href="https://Nikkdot.github.io/Cloudfire/download">
@@ -43,7 +43,7 @@ CloudFire is a browser extension that lets you protect websites, individual page
 
 ## Installation
 
-CloudFire can be installed through Chrome or Microsoft Edge using Developer Mode.
+Cloudfire can be installed through Chrome or Microsoft Edge using Developer Mode.
 
 1. Download the latest release from the [Download Page](https://Nikkdot.github.io/Cloudfire/download).
 2. Extract the downloaded ZIP file.
@@ -52,19 +52,19 @@ CloudFire can be installed through Chrome or Microsoft Edge using Developer Mode
    - Edge: `edge://extensions`
 4. Enable **Developer mode**.
 5. Select **Load unpacked**.
-6. Choose the extracted CloudFire folder.
+6. Choose the extracted Cloudfire folder.
 7. Complete the initial setup by creating your panel password and default PIN.
 
-CloudFire is now ready to use.
+Cloudfire is now ready to use.
 
 ## Protecting Local Files
 
-CloudFire can also lock files opened directly from your computer.
+Cloudfire can also lock files opened directly from your computer.
 
 To enable this feature:
 
 1. Open your browser's extensions page.
-2. Find CloudFire and select **Details**.
+2. Find Cloudfire and select **Details**.
 3. Enable **Allow access to file URLs**.
 
 You can now protect local pages and files using their `file:///` paths.
